@@ -1,0 +1,6 @@
+pandas
+numpy
+duckdb
+requests
+python-dotenv
+openpyxl
